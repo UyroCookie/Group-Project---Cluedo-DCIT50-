@@ -153,6 +153,16 @@ namespace Group_Project___Cluedo__DCIT50_.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap Lose_Img {
+            get {
+                object obj = ResourceManager.GetObject("Lose Img", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap Start_Bng {
             get {
                 object obj = ResourceManager.GetObject("Start Bng", resourceCulture);
