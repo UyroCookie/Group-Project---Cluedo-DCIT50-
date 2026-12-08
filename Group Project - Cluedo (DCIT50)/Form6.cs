@@ -21,5 +21,10 @@ namespace Group_Project___Cluedo__DCIT50_
         {
 
         }
+
+        private void pictureBox1_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
