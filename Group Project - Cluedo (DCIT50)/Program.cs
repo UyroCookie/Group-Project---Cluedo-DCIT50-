@@ -18,5 +18,7 @@ namespace Group_Project___Cluedo__DCIT50_
             Application.SetCompatibleTextRenderingDefault(false);
             Application.Run(new Form1());
         }
+
+
     }
 }
