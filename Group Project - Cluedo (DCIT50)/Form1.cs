@@ -16,5 +16,10 @@ namespace Group_Project___Cluedo__DCIT50_
         {
             InitializeComponent();
         }
+
+        private void label1_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
